@@ -1,0 +1,240 @@
+{
+  "Caries": {
+    "ten_tieng_viet": "Sâu răng",
+    "mo_ta": "Sâu răng (caries) là tình trạng mô cứng của răng bị phá hủy do acid do vi khuẩn tạo ra. Đây là bệnh răng miệng phổ biến nhất.",
+    "nguyen_nhan": [
+      "Vệ sinh răng miệng kém",
+      "Ăn nhiều đường và tinh bột",
+      "Vi khuẩn Streptococcus mutans",
+      "Khô miệng, thiếu nước bọt"
+    ],
+    "trieu_chung": [
+      "Đau răng khi ăn đồ ngọt, lạnh, nóng",
+      "Nhạy cảm răng",
+      "Có lỗ hoặc vết đen trên bề mặt răng",
+      "Đau khi nhai"
+    ],
+    "dieu_tri": [
+      "Hàn răng (filling) với composite hoặc amalgam",
+      "Điều trị tủy nếu sâu đến tủy răng",
+      "Nhổ răng nếu răng hư hỏng quá nặng"
+    ],
+    "phong_ngua": [
+      "Đánh răng 2 lần/ngày với kem đánh răng có fluoride",
+      "Dùng chỉ nha khoa hàng ngày",
+      "Hạn chế đồ ngọt và nước có ga",
+      "Khám nha khoa định kỳ 6 tháng/lần"
+    ]
+  },
+  "Crown": {
+    "ten_tieng_viet": "Mão răng (Crown)",
+    "mo_ta": "Mão răng là phục hình bọc toàn bộ bề mặt răng thật nhằm phục hồi hình dáng, chức năng và thẩm mỹ cho răng bị hư hỏng nặng.",
+    "nguyen_nhan": [
+      "Răng bị vỡ lớn, sâu rộng",
+      "Răng sau điều trị tủy cần bảo vệ",
+      "Răng bị mài mòn nhiều",
+      "Thẩm mỹ nha khoa"
+    ],
+    "trieu_chung": [
+      "Bình thường: không có triệu chứng nếu mão tốt",
+      "Nếu mão hỏng: đau, ê buốt, hở viền mão",
+      "Mão bị nứt hoặc vỡ"
+    ],
+    "dieu_tri": [
+      "Kiểm tra và thay mão nếu hỏng",
+      "Điều trị tủy trước khi làm mão nếu cần",
+      "Làm mão bằng sứ, kim loại hoặc sứ-kim loại"
+    ],
+    "phong_ngua": [
+      "Khám nha khoa định kỳ để kiểm tra tình trạng mão",
+      "Tránh cắn vật cứng",
+      "Vệ sinh mão răng đúng cách"
+    ]
+  },
+  "Filling": {
+    "ten_tieng_viet": "Trám răng / Răng đã hàn",
+    "mo_ta": "Filling là vật liệu được sử dụng để trám lỗ sâu răng sau khi loại bỏ mô răng bị hư hỏng, phục hồi lại hình dáng và chức năng của răng.",
+    "nguyen_nhan": [
+      "Sâu răng gây ra lỗ hổng trên răng",
+      "Răng bị vỡ nhỏ hoặc nứt",
+      "Mòn răng do nghiến răng"
+    ],
+    "trieu_chung": [
+      "Bình thường: không có triệu chứng",
+      "Nếu trám cũ hỏng: ê buốt, đau khi ăn",
+      "Trám bị rơi, vỡ hoặc sâu tái phát dưới trám"
+    ],
+    "dieu_tri": [
+      "Kiểm tra định kỳ tình trạng trám",
+      "Thay trám mới nếu trám cũ hỏng hoặc rơi",
+      "Nâng cấp lên mão răng nếu tổn thương lớn"
+    ],
+    "phong_ngua": [
+      "Vệ sinh răng miệng đúng cách",
+      "Khám nha khoa định kỳ",
+      "Tránh cắn vật cứng lên vùng trám"
+    ]
+  },
+  "Impacted tooth": {
+    "ten_tieng_viet": "Răng mọc lệch / Răng ngầm",
+    "mo_ta": "Răng mọc lệch là tình trạng răng không thể mọc lên đúng vị trí do bị cản trở bởi răng khác, xương hoặc nướu. Phổ biến nhất là răng khôn.",
+    "nguyen_nhan": [
+      "Thiếu không gian trên hàm",
+      "Góc mọc không đúng",
+      "Di truyền",
+      "Răng sữa chưa rụng khi răng vĩnh viễn mọc"
+    ],
+    "trieu_chung": [
+      "Đau vùng răng mọc lệch",
+      "Sưng nướu, viêm quanh chóp",
+      "Khó nhai, khó mở miệng",
+      "Hơi thở hôi do viêm nhiễm"
+    ],
+    "dieu_tri": [
+      "Nhổ răng khôn mọc lệch (phẫu thuật nhỏ)",
+      "Chỉnh nha nếu răng khác bị đẩy lệch",
+      "Theo dõi nếu không gây biến chứng"
+    ],
+    "phong_ngua": [
+      "Theo dõi sự phát triển răng từ nhỏ",
+      "Chụp X-quang định kỳ để phát hiện sớm",
+      "Can thiệp chỉnh nha sớm nếu cần"
+    ]
+  },
+  "Implant": {
+    "ten_tieng_viet": "Trụ cấy ghép Implant",
+    "mo_ta": "Implant nha khoa là trụ titan được cấy vào xương hàm để thay thế chân răng đã mất, trên đó gắn mão răng giả để phục hồi chức năng ăn nhai và thẩm mỹ.",
+    "nguyen_nhan": [
+      "Mất răng do nhổ răng, chấn thương",
+      "Bệnh nha chu nặng dẫn đến mất răng",
+      "Sâu răng không thể phục hồi"
+    ],
+    "trieu_chung": [
+      "Bình thường: không có triệu chứng sau khi tích hợp xương tốt",
+      "Nếu thất bại: đau, sưng, implant lung lay",
+      "Viêm quanh implant: chảy máu, tiêu xương"
+    ],
+    "dieu_tri": [
+      "Kiểm tra định kỳ tình trạng implant",
+      "Vệ sinh chuyên sâu nếu có viêm nướu quanh implant",
+      "Tháo và thay implant nếu thất bại hoàn toàn"
+    ],
+    "phong_ngua": [
+      "Vệ sinh implant đúng cách hàng ngày",
+      "Khám nha khoa định kỳ 3-6 tháng/lần",
+      "Không hút thuốc lá",
+      "Kiểm soát bệnh toàn thân như tiểu đường"
+    ]
+  },
+  "Missing teeth": {
+    "ten_tieng_viet": "Mất răng",
+    "mo_ta": "Mất răng là tình trạng một hoặc nhiều răng không còn trên cung hàm, gây ảnh hưởng đến chức năng ăn nhai, thẩm mỹ và sức khỏe xương hàm.",
+    "nguyen_nhan": [
+      "Sâu răng nặng phải nhổ",
+      "Viêm nha chu làm răng lung lay và rụng",
+      "Chấn thương, tai nạn",
+      "Răng bẩm sinh thiếu (hypodontia)"
+    ],
+    "trieu_chung": [
+      "Thiếu răng trên cung hàm",
+      "Khó nhai, phát âm không rõ",
+      "Các răng kế cận và đối diện bị xô lệch",
+      "Tiêu xương hàm theo thời gian",
+      "Ảnh hưởng thẩm mỹ khi cười"
+    ],
+    "dieu_tri": [
+      "Cấy ghép implant để thay thế chân răng",
+      "Làm cầu răng sứ (bridge) cố định",
+      "Hàm giả tháo lắp (partial/full denture)",
+      "Chỉnh nha đóng khoảng trống nếu phù hợp"
+    ],
+    "phong_ngua": [
+      "Vệ sinh răng miệng đúng cách để tránh sâu răng và nha chu",
+      "Khám nha khoa định kỳ để điều trị sớm",
+      "Đội mũ bảo hiểm, bảo vệ miệng khi chơi thể thao",
+      "Phục hồi răng mất sớm để tránh tiêu xương"
+    ]
+  },
+  "Periapical lesion": {
+    "ten_tieng_viet": "Viêm quanh chóp răng / Áp xe chóp răng",
+    "mo_ta": "Viêm quanh chóp là tình trạng viêm nhiễm ở vùng xương quanh chóp rễ răng, thường do vi khuẩn từ tủy răng chết lan ra ngoài gây áp xe hoặc u hạt.",
+    "nguyen_nhan": [
+      "Viêm tủy không được điều trị tiến triển",
+      "Điều trị tủy không thành công",
+      "Răng chết do chấn thương",
+      "Sâu răng nặng xâm lấn tủy"
+    ],
+    "trieu_chung": [
+      "Đau khi gõ vào răng",
+      "Sưng nướu, áp xe quanh chóp",
+      "Răng lung lay",
+      "Sốt nếu nhiễm trùng nặng",
+      "Cảm giác răng dài hơn bình thường"
+    ],
+    "dieu_tri": [
+      "Điều trị tủy (root canal treatment) hoặc điều trị tủy lại",
+      "Phẫu thuật cắt chóp răng (apicoectomy)",
+      "Dùng kháng sinh hỗ trợ",
+      "Nhổ răng nếu không thể bảo tồn"
+    ],
+    "phong_ngua": [
+      "Điều trị sâu răng và viêm tủy sớm",
+      "Điều trị tủy đúng kỹ thuật và đủ chiều dài",
+      "Tái khám định kỳ sau điều trị tủy",
+      "Chụp X-quang kiểm tra định kỳ"
+    ]
+  },
+  "Root Canal Treatment": {
+    "ten_tieng_viet": "Điều trị tủy răng (Lấy tủy)",
+    "mo_ta": "Điều trị tủy là thủ thuật nha khoa nhằm loại bỏ mô tủy bị viêm hoặc chết bên trong răng, làm sạch và trám bít hệ thống ống tủy để bảo tồn răng.",
+    "nguyen_nhan": [
+      "Viêm tủy do sâu răng sâu",
+      "Tủy chết do chấn thương",
+      "Áp xe quanh chóp",
+      "Răng bị nứt đến tủy"
+    ],
+    "trieu_chung": [
+      "Răng đã điều trị tủy thường không có triệu chứng",
+      "Nếu thất bại: đau tái phát, sưng, áp xe",
+      "Ê buốt kéo dài sau điều trị ban đầu"
+    ],
+    "dieu_tri": [
+      "Điều trị tủy lại (retreatment) nếu thất bại",
+      "Phẫu thuật cắt chóp nếu cần",
+      "Làm mão răng sau điều trị tủy để bảo vệ răng",
+      "Nhổ răng nếu không thể bảo tồn"
+    ],
+    "phong_ngua": [
+      "Điều trị sâu răng sớm trước khi lan đến tủy",
+      "Chụp X-quang kiểm tra định kỳ",
+      "Tránh chấn thương răng",
+      "Làm mão bảo vệ sau điều trị tủy"
+    ]
+  },
+  "Root Piece": {
+    "ten_tieng_viet": "Chân răng còn lại / Mảnh chân răng",
+    "mo_ta": "Root piece là phần chân răng còn sót lại trong xương hàm sau khi thân răng bị gãy hoặc nhổ không hoàn toàn. Có thể gây viêm nhiễm nếu không được xử lý.",
+    "nguyen_nhan": [
+      "Nhổ răng không hoàn toàn, gãy chân trong quá trình nhổ",
+      "Răng bị sâu hoặc gãy đến tận chân",
+      "Chấn thương làm gãy thân răng"
+    ],
+    "trieu_chung": [
+      "Có thể không triệu chứng ban đầu",
+      "Đau, sưng nướu vùng chân răng còn lại",
+      "Áp xe hoặc viêm nhiễm mạn tính",
+      "Nhìn thấy mảnh chân răng qua X-quang"
+    ],
+    "dieu_tri": [
+      "Phẫu thuật lấy chân răng còn sót",
+      "Dùng kháng sinh nếu có viêm nhiễm",
+      "Theo dõi nếu chân răng nhỏ không gây triệu chứng",
+      "Phục hồi vùng mất răng sau khi lấy chân"
+    ],
+    "phong_ngua": [
+      "Nhổ răng đúng kỹ thuật, kiểm tra chân răng đã lấy đủ",
+      "Chụp X-quang sau nhổ để xác nhận",
+      "Khám định kỳ để phát hiện chân răng sót sớm"
+    ]
+  }
+}

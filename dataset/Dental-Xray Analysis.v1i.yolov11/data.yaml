@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['Caries', 'Crown', 'Filling', 'Impacted tooth', 'Implant', 'Missing teeth', 'Periapical lesion', 'Root Canal Treatment', 'Root Piece']
+
+roboflow:
+  workspace: dentalxray-yjztn
+  project: dental-xray-analysis-zfuqf
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dentalxray-yjztn/dental-xray-analysis-zfuqf/dataset/1
